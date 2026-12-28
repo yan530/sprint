@@ -1,10 +1,10 @@
 const SPORTS = {
-  swim:     { emoji: '🏊', label: 'Swim',     color: '#38bdf8', glow: 'rgba(56,189,248,0.2)'  },
-  bike:     { emoji: '🚴', label: 'Bike',     color: '#4ade80', glow: 'rgba(74,222,128,0.2)'  },
-  run:      { emoji: '🏃', label: 'Run',      color: '#fb923c', glow: 'rgba(251,146,60,0.2)'  },
-  strength: { emoji: '💪', label: 'Strength', color: '#c084fc', glow: null                     },
-  rest:     { emoji: '😴', label: 'Rest',     color: '#4b5563', glow: null                     },
-  race:     { emoji: '🏁', label: 'Race Day', color: '#f87171', glow: 'rgba(248,113,113,0.3)'  },
+  swim:     { emoji: '🏊', label: 'Swim',     color: '#0284c7', glow: 'rgba(2,132,199,0.15)'   },
+  bike:     { emoji: '🚴', label: 'Bike',     color: '#16a34a', glow: 'rgba(22,163,74,0.15)'   },
+  run:      { emoji: '🏃', label: 'Run',      color: '#ea580c', glow: 'rgba(234,88,12,0.15)'   },
+  strength: { emoji: '💪', label: 'Strength', color: '#7c3aed', glow: null                      },
+  rest:     { emoji: '😴', label: 'Rest',     color: '#94a3b8', glow: null                      },
+  race:     { emoji: '🏁', label: 'Race Day', color: '#dc2626', glow: 'rgba(220,38,38,0.2)'    },
 };
 
 const DAYS      = ['mon','tue','wed','thu','fri','sat','sun'];

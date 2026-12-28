@@ -5,25 +5,25 @@
 }
 
 :root {
-  --bg:          #0d1117;
-  --surface:     #161b22;
-  --surface-2:   #21262d;
-  --border:      #30363d;
-  --text:        #e6edf3;
-  --muted:       #8b949e;
+  --bg:          #f0f4f8;
+  --surface:     #ffffff;
+  --surface-2:   #e8edf3;
+  --border:      #c8d3de;
+  --text:        #0f172a;
+  --muted:       #5a7184;
 
-  --swim:        #38bdf8;
-  --swim-bg:     rgba(56, 189, 248, 0.1);
-  --bike:        #4ade80;
-  --bike-bg:     rgba(74, 222, 128, 0.1);
-  --run:         #fb923c;
-  --run-bg:      rgba(251, 146, 60, 0.1);
-  --strength:    #c084fc;
-  --strength-bg: rgba(192, 132, 252, 0.1);
-  --rest:        #4b5563;
-  --rest-bg:     rgba(75, 85, 99, 0.2);
-  --race:        #f87171;
-  --race-bg:     rgba(248, 113, 113, 0.12);
+  --swim:        #0284c7;
+  --swim-bg:     rgba(2, 132, 199, 0.08);
+  --bike:        #16a34a;
+  --bike-bg:     rgba(22, 163, 74, 0.08);
+  --run:         #ea580c;
+  --run-bg:      rgba(234, 88, 12, 0.08);
+  --strength:    #7c3aed;
+  --strength-bg: rgba(124, 58, 237, 0.08);
+  --rest:        #94a3b8;
+  --rest-bg:     rgba(148, 163, 184, 0.12);
+  --race:        #dc2626;
+  --race-bg:     rgba(220, 38, 38, 0.08);
 
   --radius:    12px;
   --radius-sm: 8px;
@@ -60,7 +60,7 @@ body {
   font-size: 2.25rem;
   font-weight: 800;
   letter-spacing: -0.5px;
-  background: linear-gradient(120deg, #38bdf8 0%, #818cf8 50%, #fb923c 100%);
+  background: linear-gradient(120deg, #0284c7 0%, #6366f1 50%, #ea580c 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -126,7 +126,7 @@ body {
 
 .progress-fill {
   height: 100%;
-  background: linear-gradient(90deg, #38bdf8 0%, #818cf8 100%);
+  background: linear-gradient(90deg, #0284c7 0%, #6366f1 100%);
   border-radius: 999px;
   transition: width 0.6s ease;
   min-width: 4px;
@@ -148,7 +148,7 @@ body {
   background: var(--surface);
   border: 1px solid var(--sport-color, var(--border));
   border-radius: var(--radius);
-  box-shadow: 0 4px 24px var(--sport-glow, transparent);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07), 0 4px 24px var(--sport-glow, transparent);
   overflow: hidden;
 }
 
@@ -249,7 +249,7 @@ body {
   display: flex;
   align-items: center;
   gap: 1rem;
-  opacity: 0.6;
+  opacity: 0.75;
 }
 
 .today-rest-emoji {
@@ -306,12 +306,14 @@ body {
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
-  transition: transform 0.15s ease, border-color 0.15s ease;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
   cursor: default;
 }
 
 .day-card:hover {
   transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
 .day-card.today {
@@ -340,7 +342,7 @@ body {
 .today-pill {
   display: inline-block;
   background: var(--today-color, var(--swim));
-  color: #000;
+  color: #fff;
   font-size: 0.6rem;
   font-weight: 800;
   text-transform: uppercase;
@@ -419,11 +421,12 @@ body {
   grid-template-columns: 3rem 8rem 1fr auto auto;
   align-items: center;
   gap: 0.75rem;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
   transition: border-color 0.15s ease;
 }
 
 .week-row:hover         { border-color: var(--swim); }
-.week-row.current       { border-color: var(--swim); background: rgba(56,189,248,0.04); }
+.week-row.current       { border-color: var(--swim); background: rgba(2,132,199,0.05); }
 .week-row.recovery      { opacity: 0.75; }
 
 .week-num           { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; color: var(--muted); }
