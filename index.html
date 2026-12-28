@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sprint — Triathlon Training</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header class="app-header">
+      <div class="header-brand">
+        <h1>Sprint</h1>
+        <span class="tagline">Triathlon Training</span>
+      </div>
+      <div class="week-meta" id="week-meta"></div>
+      <div class="progress-wrap">
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <span class="progress-label" id="progress-label"></span>
+      </div>
+    </header>
+
+    <main>
+      <section class="current-week-section">
+        <div class="day-grid" id="day-grid"></div>
+      </section>
+
+      <div class="toggle-wrap">
+        <button class="toggle-btn" id="toggle-btn">View full schedule ↓</button>
+      </div>
+
+      <section class="full-schedule-section hidden" id="full-schedule">
+        <h2 class="section-heading">23-Week Plan</h2>
+        <div class="schedule-list" id="schedule-list"></div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <a href="https://du.ke" target="_blank" rel="noopener noreferrer">du.ke</a>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
