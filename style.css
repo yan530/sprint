@@ -453,3 +453,100 @@ body {
 }
 
 .app-footer a:hover { color: var(--text); }
+
+/* ── Countdown ───────────────────────────────────────────────── */
+
+.countdown-banner {
+  margin-bottom: 1.75rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.7rem 1.25rem;
+}
+
+.countdown-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.countdown-race-name {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--race);
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.countdown-units {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.countdown-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 2.5rem;
+}
+
+.cu-num {
+  font-size: 1.3rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+.cu-label {
+  font-size: 0.55rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--muted);
+}
+
+.countdown-sep {
+  font-size: 1rem;
+  color: var(--border);
+  font-weight: 700;
+  align-self: flex-start;
+  padding-top: 0.1rem;
+}
+
+/* ── Abbreviation tooltips ───────────────────────────────────── */
+
+abbr {
+  text-decoration: underline dotted;
+  text-decoration-color: var(--muted);
+  cursor: help;
+  text-underline-offset: 2px;
+}
+
+/* ── Clickable day cards ─────────────────────────────────────── */
+
+.day-card { cursor: pointer; }
+
+.day-card.selected:not(.today) {
+  border-color: rgba(230, 237, 243, 0.3);
+  background: var(--surface-2);
+}
+
+/* ── Mobile ──────────────────────────────────────────────────── */
+
+@media (max-width: 600px) {
+  #app { padding: 1.5rem 1rem 4rem; }
+
+  .header-brand h1 { font-size: 1.75rem; }
+  .week-dates-text { font-size: 1.05rem; }
+
+  .countdown-race-name { display: none; }
+  .cu-num  { font-size: 1.1rem; }
+  .countdown-unit { min-width: 2rem; }
+
+  .today-card-body { padding: 1rem; }
+  .today-sport-name { font-size: 1.2rem; }
+}

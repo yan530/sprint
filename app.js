@@ -11,6 +11,17 @@ const DAYS      = ['mon','tue','wed','thu','fri','sat','sun'];
 const DAY_NAMES = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
 const RECOVERY_WEEKS = new Set([4, 8, 12, 16, 20]);
 
+// ── Acronym expansion ─────────────────────────────────────────────────
+
+function expandAcronyms(text) {
+  return text
+    .replace(/\bWU\b/g,     '<abbr title="Warm-Up">WU</abbr>')
+    .replace(/\bCD\b/g,     '<abbr title="Cool-Down">CD</abbr>')
+    .replace(/\bbrick\b/gi, '<abbr title="Bike-to-run transition workout — jog immediately off the bike to train running on tired legs">brick</abbr>');
+}
+
+// ── Date utilities ────────────────────────────────────────────────────
+
 function parseDate(str) {
   const [y, m, d] = str.split('-').map(Number);
   return new Date(y, m - 1, d);
@@ -69,31 +80,76 @@ function getTodayDayKey(week) {
   return DAYS[diff];
 }
 
-// ── Render today's workout ────────────────────────────────────────────
+// ── Countdown ─────────────────────────────────────────────────────────
 
-function renderToday(week) {
-  const section = document.getElementById('today-section');
-  const today   = getToday();
-  const dayKey  = getTodayDayKey(week);
+function renderCountdown(race) {
+  const el = document.getElementById('countdown');
+  const raceDate = parseDate(race.date);
+  raceDate.setHours(7, 30, 0, 0);
 
-  // Not in training window
+  function tick() {
+    const diff = raceDate - Date.now();
+    if (diff <= 0) {
+      el.innerHTML = `<div class="countdown-inner"><span class="countdown-race-name">🏁 Race Day!</span></div>`;
+      return;
+    }
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor((diff % 86400000) / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+
+    el.innerHTML = `
+      <div class="countdown-inner">
+        <span class="countdown-race-name">🏁 ${race.name}</span>
+        <div class="countdown-units">
+          <div class="countdown-unit"><span class="cu-num">${d}</span><span class="cu-label">days</span></div>
+          <span class="countdown-sep">:</span>
+          <div class="countdown-unit"><span class="cu-num">${String(h).padStart(2,'0')}</span><span class="cu-label">hrs</span></div>
+          <span class="countdown-sep">:</span>
+          <div class="countdown-unit"><span class="cu-num">${String(m).padStart(2,'0')}</span><span class="cu-label">min</span></div>
+          <span class="countdown-sep">:</span>
+          <div class="countdown-unit"><span class="cu-num">${String(s).padStart(2,'0')}</span><span class="cu-label">sec</span></div>
+        </div>
+      </div>
+    `;
+  }
+
+  tick();
+  setInterval(tick, 1000);
+}
+
+// ── Render day detail card ────────────────────────────────────────────
+
+function renderDayDetail(week, dayKey) {
+  const section  = document.getElementById('today-section');
+  const today    = getToday();
+  const todayKey = getTodayDayKey(week);
+
   if (!dayKey) {
     section.innerHTML = '';
     return;
   }
 
+  const dayIndex = DAYS.indexOf(dayKey);
+  const wStart   = parseDate(week.startDate);
+  const dayDate  = new Date(wStart.getFullYear(), wStart.getMonth(), wStart.getDate() + dayIndex);
+  const isToday  = dayKey === todayKey;
+
   const session  = week.days[dayKey];
   const sp       = SPORTS[session.sport] || SPORTS.rest;
   const isRest   = session.sport === 'rest';
-  const isRace   = session.sport === 'race';
   const strength = week.floatingStrength;
+
+  const headerLabel = isToday
+    ? `Today · ${formatLongDate(today)}`
+    : `${DAY_NAMES[dayIndex]} · ${formatLongDate(dayDate)}`;
 
   if (isRest) {
     section.innerHTML = `
       <div class="today-rest-card">
         <span class="today-rest-emoji">${sp.emoji}</span>
         <div class="today-rest-info">
-          <span class="today-label">Today · ${formatLongDate(today)}</span>
+          <span class="today-label">${headerLabel}</span>
           <p>${session.instructions}</p>
         </div>
       </div>
@@ -101,19 +157,17 @@ function renderToday(week) {
     return;
   }
 
-  // Build meta string: "up to 20 min · 400 yd" or just "20 min"
   let metaParts = [];
   if (session.minutes) metaParts.push(`up to ${session.minutes} min`);
   if (session.yards)   metaParts.push(`${session.yards} yd`);
   const meta = metaParts.join(' · ');
 
-  // Strength footer — skip on race week
   const strengthHtml = (strength && strength.minutes > 0) ? `
     <div class="today-strength">
       <span class="today-strength-emoji">💪</span>
       <div class="today-strength-text">
         <span class="today-strength-label">Floating strength · ${strength.minutes} min</span>
-        — ${strength.instructions}
+        — ${expandAcronyms(strength.instructions)}
       </div>
     </div>
   ` : '';
@@ -121,7 +175,7 @@ function renderToday(week) {
   section.innerHTML = `
     <div class="today-card" style="--sport-color:${sp.color};--sport-glow:${sp.glow || 'transparent'}">
       <div class="today-card-header">
-        <span class="today-label">Today · ${formatLongDate(today)}</span>
+        <span class="today-label">${headerLabel}</span>
       </div>
       <div class="today-card-body">
         <div class="today-sport-row">
@@ -131,7 +185,7 @@ function renderToday(week) {
             ${meta ? `<span class="today-sport-meta">${meta}</span>` : ''}
           </div>
         </div>
-        <div class="today-instructions">${session.instructions}</div>
+        <div class="today-instructions">${expandAcronyms(session.instructions)}</div>
         ${strengthHtml}
       </div>
     </div>
@@ -140,7 +194,7 @@ function renderToday(week) {
 
 // ── Render weekly grid ────────────────────────────────────────────────
 
-function renderWeekGrid(week) {
+function renderWeekGrid(week, activeDayKey, onSelect) {
   document.getElementById('week-meta').innerHTML = `
     <div class="week-label-row">
       <span class="week-badge">Week ${week.week} of 23</span>
@@ -160,14 +214,15 @@ function renderWeekGrid(week) {
   grid.innerHTML = '';
 
   DAYS.forEach((dayKey, i) => {
-    const dayDate = new Date(wStart.getFullYear(), wStart.getMonth(), wStart.getDate() + i);
-    const isToday = dayDate.getTime() === today.getTime();
-    const session = week.days[dayKey] || { sport: 'rest', minutes: 0 };
-    const sp      = SPORTS[session.sport] || SPORTS.rest;
-    const isRest  = session.sport === 'rest';
+    const dayDate  = new Date(wStart.getFullYear(), wStart.getMonth(), wStart.getDate() + i);
+    const isToday  = dayDate.getTime() === today.getTime();
+    const isActive = dayKey === activeDayKey;
+    const session  = week.days[dayKey] || { sport: 'rest', minutes: 0 };
+    const sp       = SPORTS[session.sport] || SPORTS.rest;
+    const isRest   = session.sport === 'rest';
 
     const card = document.createElement('div');
-    card.className = `day-card${isToday ? ' today' : ''}${isRest ? ' rest-day' : ''}`;
+    card.className = `day-card${isToday ? ' today' : ''}${isRest ? ' rest-day' : ''}${isActive ? ' selected' : ''}`;
 
     if (isToday) {
       card.style.setProperty('--today-color', sp.color);
@@ -190,6 +245,7 @@ function renderWeekGrid(week) {
       </div>
     `;
 
+    card.addEventListener('click', () => onSelect(dayKey));
     grid.appendChild(card);
   });
 }
@@ -229,12 +285,20 @@ function renderFullSchedule(weeks, currentWeek) {
 // ── Boot ──────────────────────────────────────────────────────────────
 
 async function init() {
-  const { weeks } = await fetch('schedule.json').then(r => r.json());
+  const { race, weeks } = await fetch('schedule.json').then(r => r.json());
 
-  const current = findCurrentWeek(weeks);
+  const current   = findCurrentWeek(weeks);
+  let selectedDay = getTodayDayKey(current) || DAYS[0];
 
-  renderToday(current);
-  renderWeekGrid(current);
+  renderCountdown(race);
+  renderDayDetail(current, selectedDay);
+  renderWeekGrid(current, selectedDay, (dayKey) => {
+    selectedDay = dayKey;
+    renderDayDetail(current, dayKey);
+    document.querySelectorAll('#day-grid .day-card').forEach((card, i) => {
+      card.classList.toggle('selected', DAYS[i] === dayKey);
+    });
+  });
   renderFullSchedule(weeks, current);
 
   const btn     = document.getElementById('toggle-btn');
