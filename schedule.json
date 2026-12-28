@@ -1,348 +1,334 @@
 {
+  "race": {
+    "name": "Triangle Sprint Triathlon",
+    "date": "2027-06-05",
+    "time": "7:30 a.m. EDT",
+    "location": "Harris County Park, New Hill, NC",
+    "swim": "750 m open-water",
+    "bike": "25 km (15.5 mi)",
+    "run": "5 km (3.1 mi)"
+  },
   "weeks": [
     {
-      "week": 1,
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-03",
+      "week": 1, "startDate": "2026-12-28", "endDate": "2027-01-03",
       "focus": "Establish the routine",
+      "floatingStrength": { "minutes": 20, "instructions": "Choose a few exercises — squats or step-ups, glute bridges, push-ups, rows, bird dogs or dead bugs. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":20},{"sport":"strength","minutes":20}],
-        "tue": [{"sport":"bike","minutes":30}],
-        "wed": [{"sport":"run","minutes":25}],
-        "thu": [{"sport":"bike","minutes":35}],
-        "fri": [{"sport":"swim","minutes":20}],
-        "sat": [{"sport":"run","minutes":30}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 20, "yards": 400, "instructions": "WU 2 × 25 easy → 6 × 50 easy, focus on relaxed exhaling and a smooth pull–breathe–kick–glide rhythm → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 30, "instructions": "5 min very easy → 20 min comfortable, even pedaling → 5 min very easy." },
+        "wed": { "sport": "run", "minutes": 25, "instructions": "5 min brisk walk/easy jog → 15 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 35, "instructions": "5 min very easy → 25 min easy, conversational riding → 5 min very easy. Practice comfortable gearing; indoor bike is fine." },
+        "fri": { "sport": "swim", "minutes": 20, "yards": 500, "instructions": "WU 2 × 25 easy → 4 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 30, "instructions": "5 min brisk walk/easy jog → 20 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 2,
-      "startDate": "2027-01-04",
-      "endDate": "2027-01-10",
+      "week": 2, "startDate": "2027-01-04", "endDate": "2027-01-10",
       "focus": "Easy consistency",
+      "floatingStrength": { "minutes": 20, "instructions": "Choose a few exercises — squats or step-ups, glute bridges, push-ups, rows, bird dogs or dead bugs. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":20},{"sport":"strength","minutes":20}],
-        "tue": [{"sport":"bike","minutes":30}],
-        "wed": [{"sport":"run","minutes":25}],
-        "thu": [{"sport":"bike","minutes":40}],
-        "fri": [{"sport":"swim","minutes":20}],
-        "sat": [{"sport":"run","minutes":30}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 20, "yards": 450, "instructions": "WU 2 × 25 easy → 7 × 50 easy, focus on relaxed exhaling and a smooth pull–breathe–kick–glide rhythm → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 30, "instructions": "5 min very easy → 20 min comfortable, even pedaling → 5 min very easy." },
+        "wed": { "sport": "run", "minutes": 25, "instructions": "5 min brisk walk/easy jog → 15 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 40, "instructions": "5 min very easy → 30 min easy, conversational riding → 5 min very easy. Practice comfortable gearing; indoor bike is fine." },
+        "fri": { "sport": "swim", "minutes": 20, "yards": 500, "instructions": "WU 2 × 25 easy → 4 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 30, "instructions": "5 min brisk walk/easy jog → 20 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 3,
-      "startDate": "2027-01-11",
-      "endDate": "2027-01-17",
+      "week": 3, "startDate": "2027-01-11", "endDate": "2027-01-17",
       "focus": "Build gently",
+      "floatingStrength": { "minutes": 25, "instructions": "Choose a few exercises — squats or step-ups, glute bridges, push-ups, rows, bird dogs or dead bugs. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":20},{"sport":"strength","minutes":25}],
-        "tue": [{"sport":"bike","minutes":35}],
-        "wed": [{"sport":"run","minutes":25}],
-        "thu": [{"sport":"bike","minutes":45}],
-        "fri": [{"sport":"swim","minutes":20}],
-        "sat": [{"sport":"run","minutes":35}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 20, "yards": 400, "instructions": "WU 2 × 25 easy → 4 × 75 easy, focus on relaxed exhaling and a smooth pull–breathe–kick–glide rhythm → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 35, "instructions": "5 min very easy → 25 min comfortable, even pedaling → 5 min very easy." },
+        "wed": { "sport": "run", "minutes": 25, "instructions": "5 min brisk walk/easy jog → 15 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 45, "instructions": "5 min very easy → 35 min easy, conversational riding → 5 min very easy. Practice comfortable gearing; indoor bike is fine." },
+        "fri": { "sport": "swim", "minutes": 20, "yards": 525, "instructions": "WU 2 × 25 easy → 125 + 3 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 35, "instructions": "5 min brisk walk/easy jog → 25 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 4,
-      "startDate": "2027-01-18",
-      "endDate": "2027-01-24",
+      "week": 4, "startDate": "2027-01-18", "endDate": "2027-01-24",
       "focus": "Recovery",
+      "floatingStrength": { "minutes": 15, "instructions": "Light recovery week — keep strength brief and easy. Choose just 2–3 movements. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":15},{"sport":"strength","minutes":15}],
-        "tue": [{"sport":"bike","minutes":25}],
-        "wed": [{"sport":"run","minutes":20}],
-        "thu": [{"sport":"bike","minutes":35}],
-        "fri": [{"sport":"swim","minutes":15}],
-        "sat": [{"sport":"run","minutes":25}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 15, "yards": 250, "instructions": "WU 2 × 25 easy → 6 × 25 easy → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 25, "instructions": "5 min very easy → 15 min comfortable, even pedaling → 5 min very easy." },
+        "wed": { "sport": "run", "minutes": 20, "instructions": "5 min brisk walk/easy jog → 10 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 35, "instructions": "5 min very easy → 25 min easy, conversational riding → 5 min very easy. Practice comfortable gearing; indoor bike is fine." },
+        "fri": { "sport": "swim", "minutes": 15, "yards": 400, "instructions": "WU 2 × 25 easy → 6 × 50 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 25, "instructions": "5 min brisk walk/easy jog → 15 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 5,
-      "startDate": "2027-01-25",
-      "endDate": "2027-01-31",
+      "week": 5, "startDate": "2027-01-25", "endDate": "2027-01-31",
       "focus": "Resume the previous build",
+      "floatingStrength": { "minutes": 25, "instructions": "Choose a few exercises — squats or step-ups, glute bridges, push-ups, rows, bird dogs or dead bugs. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":20},{"sport":"strength","minutes":25}],
-        "tue": [{"sport":"bike","minutes":35}],
-        "wed": [{"sport":"run","minutes":25}],
-        "thu": [{"sport":"bike","minutes":45}],
-        "fri": [{"sport":"swim","minutes":20}],
-        "sat": [{"sport":"run","minutes":35}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 20, "yards": 500, "instructions": "WU 2 × 25 easy → 4 × 100 easy, focus on relaxed exhaling and a smooth pull–breathe–kick–glide rhythm → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 35, "instructions": "5 min very easy → 25 min comfortable, even pedaling → 5 min very easy." },
+        "wed": { "sport": "run", "minutes": 25, "instructions": "5 min brisk walk/easy jog → 15 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 45, "instructions": "5 min very easy → 35 min easy, conversational riding → 5 min very easy. Practice comfortable gearing; indoor bike is fine." },
+        "fri": { "sport": "swim", "minutes": 20, "yards": 550, "instructions": "WU 2 × 25 easy → 150 + 3 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 35, "instructions": "5 min brisk walk/easy jog → 25 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 6,
-      "startDate": "2027-02-01",
-      "endDate": "2027-02-07",
+      "week": 6, "startDate": "2027-02-01", "endDate": "2027-02-07",
       "focus": "Extend cycling endurance",
+      "floatingStrength": { "minutes": 25, "instructions": "Choose a few exercises — squats or step-ups, glute bridges, push-ups, rows, bird dogs or dead bugs. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":20},{"sport":"strength","minutes":25}],
-        "tue": [{"sport":"bike","minutes":35}],
-        "wed": [{"sport":"run","minutes":30}],
-        "thu": [{"sport":"bike","minutes":50}],
-        "fri": [{"sport":"swim","minutes":25}],
-        "sat": [{"sport":"run","minutes":35}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 20, "yards": 500, "instructions": "WU 2 × 25 easy → 4 × 100 easy, focus on relaxed exhaling and smooth technique → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 35, "instructions": "5 min very easy → 25 min comfortable, even pedaling → 5 min very easy." },
+        "wed": { "sport": "run", "minutes": 30, "instructions": "5 min brisk walk/easy jog → 20 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 50, "instructions": "5 min very easy → 40 min easy, conversational riding → 5 min very easy. Practice comfortable gearing; indoor bike is fine." },
+        "fri": { "sport": "swim", "minutes": 25, "yards": 575, "instructions": "WU 2 × 25 easy → 175 + 3 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 35, "instructions": "5 min brisk walk/easy jog → 25 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 7,
-      "startDate": "2027-02-08",
-      "endDate": "2027-02-14",
+      "week": 7, "startDate": "2027-02-08", "endDate": "2027-02-14",
       "focus": "Comfortable aerobic work",
+      "floatingStrength": { "minutes": 25, "instructions": "Choose a few exercises — squats or step-ups, glute bridges, push-ups, rows, bird dogs or dead bugs. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":25},{"sport":"strength","minutes":25}],
-        "tue": [{"sport":"bike","minutes":40}],
-        "wed": [{"sport":"run","minutes":30}],
-        "thu": [{"sport":"bike","minutes":55}],
-        "fri": [{"sport":"swim","minutes":25}],
-        "sat": [{"sport":"run","minutes":35}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 25, "yards": 600, "instructions": "WU 2 × 25 easy → 5 × 100 easy, focus on relaxed exhaling and smooth technique → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 40, "instructions": "5 min easy → 6 × (30 sec slightly quicker smooth pedaling + 30 sec normal easy) → 24 min easy → 5 min very easy. Stay seated; no sprinting." },
+        "wed": { "sport": "run", "minutes": 30, "instructions": "5 min brisk walk/easy jog → 20 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 55, "instructions": "5 min very easy → 45 min easy, conversational riding → 5 min very easy. Practice comfortable gearing; indoor bike is fine." },
+        "fri": { "sport": "swim", "minutes": 25, "yards": 600, "instructions": "WU 2 × 25 easy → 200 + 3 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 35, "instructions": "5 min brisk walk/easy jog → 25 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 8,
-      "startDate": "2027-02-15",
-      "endDate": "2027-02-21",
+      "week": 8, "startDate": "2027-02-15", "endDate": "2027-02-21",
       "focus": "Recovery",
+      "floatingStrength": { "minutes": 20, "instructions": "Light recovery week — keep strength brief and easy. Choose just 2–3 movements. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":20},{"sport":"strength","minutes":20}],
-        "tue": [{"sport":"bike","minutes":30}],
-        "wed": [{"sport":"run","minutes":25}],
-        "thu": [{"sport":"bike","minutes":40}],
-        "fri": [{"sport":"swim","minutes":20}],
-        "sat": [{"sport":"run","minutes":30}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 20, "yards": 400, "instructions": "WU 2 × 25 easy → 6 × 50 easy → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 30, "instructions": "5 min very easy → 20 min comfortable, even pedaling → 5 min very easy." },
+        "wed": { "sport": "run", "minutes": 25, "instructions": "5 min brisk walk/easy jog → 15 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 40, "instructions": "5 min very easy → 30 min easy, conversational riding → 5 min very easy. Practice comfortable gearing; indoor bike is fine." },
+        "fri": { "sport": "swim", "minutes": 20, "yards": 500, "instructions": "WU 2 × 25 easy → 4 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 30, "instructions": "5 min brisk walk/easy jog → 20 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 9,
-      "startDate": "2027-02-22",
-      "endDate": "2027-02-28",
+      "week": 9, "startDate": "2027-02-22", "endDate": "2027-02-28",
       "focus": "Resume endurance build",
+      "floatingStrength": { "minutes": 25, "instructions": "Choose a few exercises — squats or step-ups, glute bridges, push-ups, rows, bird dogs or dead bugs. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":25},{"sport":"strength","minutes":25}],
-        "tue": [{"sport":"bike","minutes":40}],
-        "wed": [{"sport":"run","minutes":30}],
-        "thu": [{"sport":"bike","minutes":55}],
-        "fri": [{"sport":"swim","minutes":30}],
-        "sat": [{"sport":"run","minutes":35}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 25, "yards": 600, "instructions": "WU 2 × 25 easy → 4 × 125 easy, focus on relaxed exhaling and smooth technique → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 40, "instructions": "5 min easy → 6 × (30 sec slightly quicker smooth pedaling + 30 sec normal easy) → 24 min easy → 5 min very easy. Stay seated; no sprinting." },
+        "wed": { "sport": "run", "minutes": 30, "instructions": "5 min brisk walk/easy jog → 20 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 55, "instructions": "5 min very easy → 45 min easy, conversational riding → 5 min very easy. Practice comfortable gearing; indoor bike is fine." },
+        "fri": { "sport": "swim", "minutes": 30, "yards": 650, "instructions": "WU 2 × 25 easy → 250 + 3 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 35, "instructions": "5 min brisk walk/easy jog → 25 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 10,
-      "startDate": "2027-03-01",
-      "endDate": "2027-03-07",
+      "week": 10, "startDate": "2027-03-01", "endDate": "2027-03-07",
       "focus": "Reach a one-hour ride",
+      "floatingStrength": { "minutes": 25, "instructions": "Choose a few exercises — squats or step-ups, glute bridges, push-ups, rows, bird dogs or dead bugs. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":30},{"sport":"strength","minutes":25}],
-        "tue": [{"sport":"bike","minutes":40}],
-        "wed": [{"sport":"run","minutes":30}],
-        "thu": [{"sport":"bike","minutes":60}],
-        "fri": [{"sport":"swim","minutes":30}],
-        "sat": [{"sport":"run","minutes":35}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 30, "yards": 725, "instructions": "WU 2 × 25 easy → 5 × 125 easy, focus on relaxed exhaling and smooth technique → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 40, "instructions": "5 min easy → 6 × (30 sec slightly quicker smooth pedaling + 30 sec normal easy) → 24 min easy → 5 min very easy. Stay seated; no sprinting." },
+        "wed": { "sport": "run", "minutes": 30, "instructions": "5 min brisk walk/easy jog → 20 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 60, "instructions": "5 min very easy → 50 min easy, conversational riding → 5 min very easy. Practice comfortable gearing; indoor bike is fine." },
+        "fri": { "sport": "swim", "minutes": 30, "yards": 700, "instructions": "WU 2 × 25 easy → 300 + 3 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 35, "instructions": "5 min brisk walk/easy jog → 25 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 11,
-      "startDate": "2027-03-08",
-      "endDate": "2027-03-14",
+      "week": 11, "startDate": "2027-03-08", "endDate": "2027-03-14",
       "focus": "Optional controlled effort on Tuesday",
+      "floatingStrength": { "minutes": 25, "instructions": "Choose a few exercises — squats or step-ups, glute bridges, push-ups, rows, bird dogs or dead bugs. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":30},{"sport":"strength","minutes":25}],
-        "tue": [{"sport":"bike","minutes":45}],
-        "wed": [{"sport":"run","minutes":30}],
-        "thu": [{"sport":"bike","minutes":65}],
-        "fri": [{"sport":"swim","minutes":30}],
-        "sat": [{"sport":"run","minutes":40}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 30, "yards": 700, "instructions": "WU 2 × 25 easy → 4 × 150 easy, focus on relaxed exhaling and smooth technique → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 45, "instructions": "10 min easy → 4 × (2 min steady + 2 min easy) → 14 min easy → 5 min very easy. If tired, make the whole ride easy." },
+        "wed": { "sport": "run", "minutes": 30, "instructions": "5 min brisk walk/easy jog → 20 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 65, "instructions": "5 min very easy → 55 min easy, conversational riding → 5 min very easy. Practice comfortable gearing; indoor bike is fine." },
+        "fri": { "sport": "swim", "minutes": 30, "yards": 650, "instructions": "WU 2 × 25 easy → 350 + 2 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 40, "instructions": "5 min brisk walk/easy jog → 30 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 12,
-      "startDate": "2027-03-15",
-      "endDate": "2027-03-21",
+      "week": 12, "startDate": "2027-03-15", "endDate": "2027-03-21",
       "focus": "Recovery — all easy",
+      "floatingStrength": { "minutes": 20, "instructions": "Light recovery week — keep strength brief and easy. Choose just 2–3 movements. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":20},{"sport":"strength","minutes":20}],
-        "tue": [{"sport":"bike","minutes":35}],
-        "wed": [{"sport":"run","minutes":25}],
-        "thu": [{"sport":"bike","minutes":50}],
-        "fri": [{"sport":"swim","minutes":25}],
-        "sat": [{"sport":"run","minutes":30}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 20, "yards": 400, "instructions": "WU 2 × 25 easy → 6 × 50 easy → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 35, "instructions": "5 min very easy → 25 min comfortable, even pedaling → 5 min very easy." },
+        "wed": { "sport": "run", "minutes": 25, "instructions": "5 min brisk walk/easy jog → 15 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 50, "instructions": "5 min very easy → 40 min easy, conversational riding → 5 min very easy. Practice comfortable gearing; indoor bike is fine." },
+        "fri": { "sport": "swim", "minutes": 25, "yards": 600, "instructions": "WU 2 × 25 easy → 4 × 125 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 30, "instructions": "5 min brisk walk/easy jog → 20 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 13,
-      "startDate": "2027-03-22",
-      "endDate": "2027-03-28",
+      "week": 13, "startDate": "2027-03-22", "endDate": "2027-03-28",
       "focus": "Resume endurance build",
+      "floatingStrength": { "minutes": 25, "instructions": "Choose a few exercises — squats or step-ups, glute bridges, push-ups, rows, bird dogs or dead bugs. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":30},{"sport":"strength","minutes":25}],
-        "tue": [{"sport":"bike","minutes":45}],
-        "wed": [{"sport":"run","minutes":30}],
-        "thu": [{"sport":"bike","minutes":65}],
-        "fri": [{"sport":"swim","minutes":30}],
-        "sat": [{"sport":"run","minutes":40}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 30, "yards": 700, "instructions": "WU 2 × 25 easy → 4 × 150 easy, focus on relaxed exhaling and smooth technique → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 45, "instructions": "10 min easy → 3 × (3 min steady + 2 min easy) → 15 min easy → 5 min very easy. If tired, make the whole ride easy." },
+        "wed": { "sport": "run", "minutes": 30, "instructions": "5 min brisk walk/easy jog → 20 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 65, "instructions": "5 min very easy → 55 min easy, conversational riding → 5 min very easy. If conditions allow, ride outdoors on a safe route; practice shifting, braking, and controlled turns." },
+        "fri": { "sport": "swim", "minutes": 30, "yards": 700, "instructions": "WU 2 × 25 easy → 400 + 2 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 40, "instructions": "5 min brisk walk/easy jog → 30 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 14,
-      "startDate": "2027-03-29",
-      "endDate": "2027-04-04",
+      "week": 14, "startDate": "2027-03-29", "endDate": "2027-04-04",
       "focus": "Controlled Tuesday effort",
+      "floatingStrength": { "minutes": 25, "instructions": "Choose a few exercises — squats or step-ups, glute bridges, push-ups, rows, bird dogs or dead bugs. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":30},{"sport":"strength","minutes":25}],
-        "tue": [{"sport":"bike","minutes":45}],
-        "wed": [{"sport":"run","minutes":35}],
-        "thu": [{"sport":"bike","minutes":70}],
-        "fri": [{"sport":"swim","minutes":35}],
-        "sat": [{"sport":"run","minutes":40}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 30, "yards": 700, "instructions": "WU 2 × 25 easy → 4 × 150 easy, focus on relaxed exhaling and smooth technique → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 45, "instructions": "10 min easy → 4 × (3 min steady + 2 min easy) → 10 min easy → 5 min very easy. If tired, make the whole ride easy." },
+        "wed": { "sport": "run", "minutes": 35, "instructions": "5 min brisk walk/easy jog → 25 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 70, "instructions": "5 min very easy → 60 min easy, conversational riding → 5 min very easy. If conditions allow, ride outdoors on a safe route; practice shifting, braking, and controlled turns." },
+        "fri": { "sport": "swim", "minutes": 35, "yards": 750, "instructions": "WU 2 × 25 easy → 450 + 2 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 40, "instructions": "5 min brisk walk/easy jog → 30 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 15,
-      "startDate": "2027-04-05",
-      "endDate": "2027-04-11",
+      "week": 15, "startDate": "2027-04-05", "endDate": "2027-04-11",
       "focus": "Optional short brick",
+      "floatingStrength": { "minutes": 25, "instructions": "Choose a few exercises — squats or step-ups, glute bridges, push-ups, rows, bird dogs or dead bugs. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":35},{"sport":"strength","minutes":25}],
-        "tue": [{"sport":"bike","minutes":45}],
-        "wed": [{"sport":"run","minutes":35}],
-        "thu": [{"sport":"bike","minutes":75}],
-        "fri": [{"sport":"swim","minutes":35}],
-        "sat": [{"sport":"run","minutes":40}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 35, "yards": 800, "instructions": "WU 2 × 25 easy → 4 × 175 easy, focus on relaxed exhaling and smooth technique → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 45, "instructions": "10 min easy → 4 × (3 min steady + 2 min easy) → 10 min easy → 5 min very easy. If tired, make the whole ride easy." },
+        "wed": { "sport": "run", "minutes": 35, "instructions": "5 min brisk walk/easy jog → 25 min easy running → 5 min walk/easy jog. No speed target. Optional: replace with 5–10 min easy jog immediately after Thursday's bike (brick session)." },
+        "thu": { "sport": "bike", "minutes": 75, "instructions": "5 min very easy → 65 min easy, conversational riding → 5 min very easy. Ride outdoors on a safe route when possible; practice shifting, braking, and controlled turns." },
+        "fri": { "sport": "swim", "minutes": 35, "yards": 800, "instructions": "WU 2 × 25 easy → 500 + 2 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 40, "instructions": "5 min brisk walk/easy jog → 30 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 16,
-      "startDate": "2027-04-12",
-      "endDate": "2027-04-18",
+      "week": 16, "startDate": "2027-04-12", "endDate": "2027-04-18",
       "focus": "Recovery — no brick",
+      "floatingStrength": { "minutes": 20, "instructions": "Light recovery week — keep strength brief and easy. Choose just 2–3 movements. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":25},{"sport":"strength","minutes":20}],
-        "tue": [{"sport":"bike","minutes":35}],
-        "wed": [{"sport":"run","minutes":25}],
-        "thu": [{"sport":"bike","minutes":55}],
-        "fri": [{"sport":"swim","minutes":25}],
-        "sat": [{"sport":"run","minutes":30}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 25, "yards": 500, "instructions": "WU 2 × 25 easy → 4 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 35, "instructions": "5 min very easy → 25 min comfortable, even pedaling → 5 min very easy." },
+        "wed": { "sport": "run", "minutes": 25, "instructions": "5 min brisk walk/easy jog → 15 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 55, "instructions": "5 min very easy → 45 min easy, conversational riding → 5 min very easy. Practice comfortable gearing; indoor bike is fine." },
+        "fri": { "sport": "swim", "minutes": 25, "yards": 600, "instructions": "WU 2 × 25 easy → 4 × 125 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 30, "instructions": "5 min brisk walk/easy jog → 20 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 17,
-      "startDate": "2027-04-19",
-      "endDate": "2027-04-25",
+      "week": 17, "startDate": "2027-04-19", "endDate": "2027-04-25",
       "focus": "Practice race equipment and transitions",
+      "floatingStrength": { "minutes": 25, "instructions": "Choose a few exercises — squats or step-ups, glute bridges, push-ups, rows, bird dogs or dead bugs. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":35},{"sport":"strength","minutes":25}],
-        "tue": [{"sport":"bike","minutes":45}],
-        "wed": [{"sport":"run","minutes":35}],
-        "thu": [{"sport":"bike","minutes":75}],
-        "fri": [{"sport":"swim","minutes":35}],
-        "sat": [{"sport":"run","minutes":40}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 35, "yards": 800, "instructions": "WU 2 × 25 easy → 4 × 175 easy, focus on relaxed exhaling and smooth technique → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 45, "instructions": "10 min easy → 3 × (4 min steady + 2 min easy) → 12 min easy → 5 min very easy. If tired, make the whole ride easy." },
+        "wed": { "sport": "run", "minutes": 35, "instructions": "5 min brisk walk/easy jog → 25 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 75, "instructions": "5 min very easy → 65 min easy → 5 min very easy. Use your race bike outdoors. Record distance; keep effort easy. Lay out helmet, shoes, and race gear beforehand; rehearse changing shoes after the ride." },
+        "fri": { "sport": "swim", "minutes": 35, "yards": 900, "instructions": "WU 2 × 25 easy → 600 + 2 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 40, "instructions": "5 min brisk walk/easy jog → 30 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 18,
-      "startDate": "2027-04-26",
-      "endDate": "2027-05-02",
+      "week": 18, "startDate": "2027-04-26", "endDate": "2027-05-02",
       "focus": "Optional short brick",
+      "floatingStrength": { "minutes": 25, "instructions": "Choose a few exercises — squats or step-ups, glute bridges, push-ups, rows, bird dogs or dead bugs. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":35},{"sport":"strength","minutes":25}],
-        "tue": [{"sport":"bike","minutes":50}],
-        "wed": [{"sport":"run","minutes":35}],
-        "thu": [{"sport":"bike","minutes":80}],
-        "fri": [{"sport":"swim","minutes":35}],
-        "sat": [{"sport":"run","minutes":40}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 35, "yards": 800, "instructions": "WU 2 × 25 easy → 4 × 175 easy, focus on relaxed exhaling and smooth technique → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 50, "instructions": "10 min easy → 4 × (4 min steady + 2 min easy) → 11 min easy → 5 min very easy. If tired, make the whole ride easy." },
+        "wed": { "sport": "run", "minutes": 35, "instructions": "5 min brisk walk/easy jog → 25 min easy running → 5 min walk/easy jog. No speed target. Optional: replace with 10 min easy jog immediately after Thursday's bike (brick session)." },
+        "thu": { "sport": "bike", "minutes": 80, "instructions": "5 min very easy → 70 min easy → 5 min very easy. Use your race bike outdoors. Record distance; keep effort easy. Lay out helmet, shoes, and race gear beforehand; rehearse changing shoes after the ride." },
+        "fri": { "sport": "swim", "minutes": 35, "yards": 950, "instructions": "WU 2 × 25 easy → 650 + 2 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 40, "instructions": "5 min brisk walk/easy jog → 30 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 19,
-      "startDate": "2027-05-03",
-      "endDate": "2027-05-09",
+      "week": 19, "startDate": "2027-05-03", "endDate": "2027-05-09",
       "focus": "Race-distance swim readiness",
+      "floatingStrength": { "minutes": 25, "instructions": "Choose a few exercises — squats or step-ups, glute bridges, push-ups, rows, bird dogs or dead bugs. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":35},{"sport":"strength","minutes":25}],
-        "tue": [{"sport":"bike","minutes":50}],
-        "wed": [{"sport":"run","minutes":35}],
-        "thu": [{"sport":"bike","minutes":85}],
-        "fri": [{"sport":"swim","minutes":40}],
-        "sat": [{"sport":"run","minutes":40}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 35, "yards": 900, "instructions": "WU 2 × 25 easy → 4 × 200 easy, focus on relaxed exhaling and smooth technique → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 50, "instructions": "10 min easy → 3 × (5 min steady + 2 min easy) → 14 min easy → 5 min very easy. If tired, make the whole ride easy." },
+        "wed": { "sport": "run", "minutes": 35, "instructions": "5 min brisk walk/easy jog → 25 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 85, "instructions": "5 min very easy → 75 min easy → 5 min very easy. On a safe route, aim to cover 25 km comfortably within this time. Stop at the listed time rather than speeding up. Lay out race gear beforehand; rehearse transitions after the ride." },
+        "fri": { "sport": "swim", "minutes": 40, "yards": 950, "instructions": "WU 2 × 25 easy → 750 + 100 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 40, "instructions": "5 min brisk walk/easy jog → 30 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 20,
-      "startDate": "2027-05-10",
-      "endDate": "2027-05-16",
+      "week": 20, "startDate": "2027-05-10", "endDate": "2027-05-16",
       "focus": "Recovery — all easy",
+      "floatingStrength": { "minutes": 20, "instructions": "Light recovery week — keep strength brief and easy. Choose just 2–3 movements. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":25},{"sport":"strength","minutes":20}],
-        "tue": [{"sport":"bike","minutes":35}],
-        "wed": [{"sport":"run","minutes":25}],
-        "thu": [{"sport":"bike","minutes":60}],
-        "fri": [{"sport":"swim","minutes":30}],
-        "sat": [{"sport":"run","minutes":30}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 25, "yards": 500, "instructions": "WU 2 × 25 easy → 4 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 35, "instructions": "5 min very easy → 25 min comfortable, even pedaling → 5 min very easy." },
+        "wed": { "sport": "run", "minutes": 25, "instructions": "5 min brisk walk/easy jog → 15 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 60, "instructions": "5 min very easy → 50 min easy, conversational riding → 5 min very easy. Practice comfortable gearing; indoor bike is fine." },
+        "fri": { "sport": "swim", "minutes": 30, "yards": 700, "instructions": "WU 2 × 25 easy → 4 × 150 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 30, "instructions": "5 min brisk walk/easy jog → 20 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 21,
-      "startDate": "2027-05-17",
-      "endDate": "2027-05-23",
-      "focus": "Final substantial week",
+      "week": 21, "startDate": "2027-05-17", "endDate": "2027-05-23",
+      "focus": "Final substantial week — no all-out simulation",
+      "floatingStrength": { "minutes": 20, "instructions": "Choose a few exercises — squats or step-ups, glute bridges, push-ups, rows, bird dogs or dead bugs. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":35},{"sport":"strength","minutes":20}],
-        "tue": [{"sport":"bike","minutes":45}],
-        "wed": [{"sport":"run","minutes":30}],
-        "thu": [{"sport":"bike","minutes":80}],
-        "fri": [{"sport":"swim","minutes":35}],
-        "sat": [{"sport":"run","minutes":40}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 35, "yards": 800, "instructions": "WU 2 × 25 easy → 4 × 175 easy, focus on relaxed exhaling and smooth technique → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 45, "instructions": "10 min easy → 3 × (4 min steady + 2 min easy) → 12 min easy → 5 min very easy. If tired, make the whole ride easy." },
+        "wed": { "sport": "run", "minutes": 30, "instructions": "5 min brisk walk/easy jog → 20 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 80, "instructions": "5 min very easy → 70 min easy → 5 min very easy. On a safe route, aim to cover 25 km comfortably. Stop at the listed time; keep effort easy. Lay out race gear beforehand; rehearse transitions after the ride." },
+        "fri": { "sport": "swim", "minutes": 35, "yards": 925, "instructions": "WU 2 × 25 easy → 825 easy (the race distance) → CD 2 × 25 easy. Aim for calm breathing with energy left afterward. Pool completion does not replace supervised open-water practice." },
+        "sat": { "sport": "run", "minutes": 40, "instructions": "5 min brisk walk/easy jog → 30 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 22,
-      "startDate": "2027-05-24",
-      "endDate": "2027-05-30",
+      "week": 22, "startDate": "2027-05-24", "endDate": "2027-05-30",
       "focus": "Taper — shorten sessions",
+      "floatingStrength": { "minutes": 15, "instructions": "Taper week — keep strength very light. Choose just 1–2 easy movements. Add to any Mon–Sat day when you feel recovered." },
       "days": {
-        "mon": [{"sport":"swim","minutes":25},{"sport":"strength","minutes":15}],
-        "tue": [{"sport":"bike","minutes":35}],
-        "wed": [{"sport":"run","minutes":25}],
-        "thu": [{"sport":"bike","minutes":55}],
-        "fri": [{"sport":"swim","minutes":25}],
-        "sat": [{"sport":"run","minutes":30}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 25, "yards": 500, "instructions": "WU 2 × 25 easy → 4 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec after each repeat, longer if needed." },
+        "tue": { "sport": "bike", "minutes": 35, "instructions": "10 min easy → 3 × (1 min steady + 2 min easy) → 11 min easy → 5 min very easy. If tired, make the whole ride easy." },
+        "wed": { "sport": "run", "minutes": 25, "instructions": "5 min brisk walk/easy jog → 15 min easy running → 5 min walk/easy jog. No speed target." },
+        "thu": { "sport": "bike", "minutes": 55, "instructions": "5 min very easy → 45 min easy, conversational riding → 5 min very easy. Practice comfortable gearing; indoor bike is fine." },
+        "fri": { "sport": "swim", "minutes": 25, "yards": 500, "instructions": "WU 2 × 25 easy → 4 × 100 easy → CD 2 × 25 easy. Rest 30–45 sec. Split the longest stretch into shorter repeats if it stops feeling controlled." },
+        "sat": { "sport": "run", "minutes": 30, "instructions": "5 min brisk walk/easy jog → 20 min easy running → 5 min walk/easy jog. Keep the pace conversational throughout." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full rest day." }
       }
     },
     {
-      "week": 23,
-      "startDate": "2027-05-31",
-      "endDate": "2027-06-06",
-      "focus": "Race week",
+      "week": 23, "startDate": "2027-05-31", "endDate": "2027-06-06",
+      "focus": "Race week — Triangle Sprint Triathlon, June 5",
+      "floatingStrength": { "minutes": 0, "instructions": "Skip strength this week. Rest and arrive at the race fresh." },
       "days": {
-        "mon": [{"sport":"swim","minutes":15,"note":"no strength"}],
-        "tue": [{"sport":"bike","minutes":20,"note":"easy"}],
-        "wed": [{"sport":"run","minutes":15,"note":"easy"}],
-        "thu": [{"sport":"bike","minutes":15,"note":"easy"}],
-        "fri": [{"sport":"swim","minutes":10,"note":"easy"}],
-        "sat": [{"sport":"race","minutes":0}],
-        "sun": [{"sport":"rest","minutes":0}]
+        "mon": { "sport": "swim", "minutes": 15, "yards": 300, "instructions": "2 × 25 easy → 4 × 50 relaxed → 2 × 25 easy. Rest 30–45 sec between repeats. Finish early if done." },
+        "tue": { "sport": "bike", "minutes": 20, "instructions": "5 min very easy → 10 min easy → 5 min very easy. Check brakes, tires, helmet, and shifting." },
+        "wed": { "sport": "run", "minutes": 15, "instructions": "5 min walk/easy jog → 5 min easy running → 5 min walk/easy jog." },
+        "thu": { "sport": "bike", "minutes": 15, "instructions": "5 min very easy → 5 min easy → 5 min very easy. Finish feeling fresh. Check the organizer's water-temperature update and wetsuit guidance." },
+        "fri": { "sport": "swim", "minutes": 10, "yards": 200, "note": "easy", "instructions": "2 × 25 easy → 2 × 50 relaxed → 2 × 25 easy. Rest between repeats. Skip if travel or fatigue makes this awkward. Packet pickup: Fri Jun 4, 3–6 p.m., Inside-Out Sports, 2002 Grisdale Lane, Cary — bring photo ID." },
+        "sat": { "sport": "race", "minutes": 0, "instructions": "Race starts 7:30 a.m. EDT at Harris County Park. Allow time for parking, transition setup, and check-in. Packet pickup at race site 5:45–7 a.m. if not collected Friday. 750 m swim → 25 km bike → 5 km run. Start the swim calmly, settle into controlled cycling, begin the run conservatively." },
+        "sun": { "sport": "rest", "minutes": 0, "instructions": "Full recovery day. You did it!" }
       }
     }
   ]
