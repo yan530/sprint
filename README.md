@@ -30,3 +30,4 @@ Two swims, two rides, two runs, and one strength session per week. Swim and stre
 ## Live
 
 [du.ke/sprint](https://du.ke/sprint)
+[yan530.github.io/sprint/](https://yan530.github.io/sprint/)
