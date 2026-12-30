@@ -96,7 +96,6 @@ function renderCountdown(race) {
     const d = Math.floor(diff / 86400000);
     const h = Math.floor((diff % 86400000) / 3600000);
     const m = Math.floor((diff % 3600000) / 60000);
-    const s = Math.floor((diff % 60000) / 1000);
 
     el.innerHTML = `
       <div class="countdown-inner">
@@ -107,15 +106,13 @@ function renderCountdown(race) {
           <div class="countdown-unit"><span class="cu-num">${String(h).padStart(2,'0')}</span><span class="cu-label">hrs</span></div>
           <span class="countdown-sep">:</span>
           <div class="countdown-unit"><span class="cu-num">${String(m).padStart(2,'0')}</span><span class="cu-label">min</span></div>
-          <span class="countdown-sep">:</span>
-          <div class="countdown-unit"><span class="cu-num">${String(s).padStart(2,'0')}</span><span class="cu-label">sec</span></div>
         </div>
       </div>
     `;
   }
 
   tick();
-  setInterval(tick, 1000);
+  setInterval(tick, 60000);
 }
 
 // ── Render day detail card ────────────────────────────────────────────
